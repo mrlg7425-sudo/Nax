@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-orbitron: "Orbitron", sans-serif;
+}
+
+body {
+  font-family: var(--font-orbitron);
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #000;
+  touch-action: none;
+}
+
+.dashboard-bg {
+  background: radial-gradient(circle, #200000 0%, #000 100%);
+}
+
+.hub-box {
+  box-shadow: 0 0 50px rgba(255, 0, 0, 0.6), inset 0 0 20px rgba(255,0,0,0.2);
+}
+
+.nav-btn:hover {
+  background: #FF0000;
+  color: #FFF;
+  box-shadow: 0 0 20px #FF0000;
+}
+
+.text-shadow-red {
+  text-shadow: 0 0 10px #FF0000;
+}
+
+.text-shadow-gold {
+  text-shadow: 0 0 15px #FFD700;
+}
+
+.text-shadow-current {
+  text-shadow: 0 0 8px currentColor;
+}
+
+.text-glow-red {
+  color: #ff0000;
+  text-shadow: 0 0 8px #ff0000, 0 0 15px #ff0000;
+  animation: glow-pulse 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes glow-pulse {
+  from {
+    text-shadow: 0 0 5px #ff0000, 0 0 10px #ff0000;
+  }
+  to {
+    text-shadow: 0 0 10px #ff0000, 0 0 20px #ff0000, 0 0 30px #ff0000;
+  }
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+.animate-blink {
+  animation: blink 1s infinite;
+}
+
+@keyframes pulseText {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.animate-pulseText {
+  animation: pulseText 2s infinite;
+}
